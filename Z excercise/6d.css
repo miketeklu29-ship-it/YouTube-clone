@@ -1,0 +1,13 @@
+.model {
+    font-size: 35px;
+    font-weight: bold;
+    margin-left: 110px;
+    margin-bottom: 0px;
+  }
+  .method {
+    font-size: 20px;
+    margin-top: 20px;
+  }
+  .span-1 {
+    text-decoration: underline;
+  }

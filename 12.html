@@ -1,0 +1,114 @@
+<!DOCTYPE>
+<html>
+  <head>
+    <style>
+      .text {
+        font-size: 18px;
+        justify-content: start;
+      }
+      .number {
+        background-color: blue;
+        padding: 5px;
+        border-radius: 15px;
+        justify-content: end;
+      }
+      p {
+        margin-bottom: 5px;
+        margin-top: 0px;
+      }
+      .search {
+        width: 100%;
+        border-radius: 10px;
+        border: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div style="
+      display: flex;
+      flex-direction: row;
+      margin-bottom: 20px;">
+     <div style="
+     background-color: lightblue;
+     width: 50px;">item 1</div>
+     <div style="
+     background-color: lightpink;
+     flex: 1;">item 2</div>
+     <div style="
+     background-color: lightblue;
+     width: 75px;">item 3</div>
+    </div>
+    <div style="
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;">
+     <div style="
+     background-color: lightpink;">item 1</div>
+     <div style="
+     background-color: lightpink;
+     ">item 2</div>
+     <div style="
+     background-color: lightpink;
+     ">item 3</div>
+     <div style="background-color: lightpink">item 4</div>
+    </div>
+     <div style="
+      display: flex;
+      flex-direction: row;
+      margin-bottom: 20px
+      ">
+     <div style="
+     background-color: lightblue;
+     width: 50px;
+     justify-content: start;">item 1</div>
+     <div style="
+     background-color: lightpink;
+     width: 50px;
+     justify-content: end;">item 2</div>
+     </div>
+     <div>
+      <div style="
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between">
+        <p class="text">Home</p>
+        <p class="number">14</p>
+      </div>
+      <div style="
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between"> 
+        <p class="text">Notification</p>
+        <p class="number">3</p>
+      </div>
+      <div style="
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between">
+        <p class="text">Messages</p>
+        <p class="number">5</p>
+      </div>
+     </div>
+     <div style="
+     display: flex;
+     flex-direction: row;
+     background-color: purple;
+     height:50px;
+     align-items: center;">
+        <div style="
+        color: white;
+        width: 70px;
+        margin-left: 10px;">Home</div>
+        <div style="
+        flex:1;
+        border-radius: 10px,"><input class="search" type="text" placeholder="Search"></div>
+        <div><button style="
+        background-color: purple;
+        margin-left: 70px;
+        margin-right: 10px;
+        border-width: 1px;
+        border-style: solid;
+        border-color: white;">Download</button></div>
+     </div>
+  </body>
+</html>
